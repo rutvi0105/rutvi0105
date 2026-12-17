@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**rutvi0105/rutvi0105** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Rutvi Patel 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech Computer Science Student at Karnavati University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+- 🌱 Currently learning Java, C++ and Python.
+- 💻 Interested in Software Development.
+- 📚 Learning Data Structures and Algorithms.
+- 🗄️ Exploring Database Management Systems.
+- 🚀 Improving my programming and problem-solving skills.
+
+## 🛠️ Technical Skills
+- **Programming:** C++, Java
+- **Database:** MySQL
+- **Core Concepts:** OOP, Data Structures
+- **Tools:** VS Code, GitHub
+
+## 🎯 My Goals
+- Build practical programming projects.
+- Improve my coding skills.
+- Learn new technologies.
+- Prepare for software development opportunities.
+
+## 📫 Contact Me
+- Email: rutvipatel0105@gmail.com
+- GitHub: [rutvi0105](https://github.com/rutvi0105)
+
+---
+⭐ Thanks for visiting my profile!
